@@ -1,0 +1,9 @@
+{
+  "name": "DOJO360 — Taekwondo Academy",
+  "short_name": "DOJO360",
+  "description": "Train. Connect. Progress.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#123B78"
+}

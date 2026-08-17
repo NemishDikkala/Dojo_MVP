@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123B78">
+<title>DOJO360 — All Pages Mockup</title>
+<link rel="manifest" href="manifest.json">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f7f9fc;color:#17233d}
+:root{--navy:#0c2143;--blue:#315ed1;--light:#edf3ff;--muted:#718096;--border:#e7ecf3;--white:#fff;--green:#24a47a;--orange:#e9a13b;--red:#df5965;--purple:#7568df;--shadow:0 10px 32px rgba(27,48,84,.07);--radius:18px}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:250px;background:linear-gradient(180deg,#0c2143,#15325f);color:#fff;padding:22px 14px;z-index:20;overflow:auto}.brand{display:flex;gap:10px;align-items:center;padding:5px 10px 22px}.brandmark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#3968d9,#7089e5);font-size:22px}.brand b{font-size:19px}.brand small{display:block;color:#aebed8;font-size:8px;letter-spacing:.6px;margin-top:2px}.nav{display:grid;gap:4px}.nav button{border:0;background:transparent;color:#b9c7dd;text-align:left;padding:11px 12px;border-radius:10px;font-size:12px;display:flex;gap:11px;align-items:center}.nav button:hover,.nav button.active{background:#315ed1;color:#fff}.nav i{width:20px;text-align:center;font-style:normal}.sidefoot{margin-top:24px;padding:10px;color:#91a6c7;font-size:9px;line-height:1.5}
+.main{margin-left:250px;padding:24px 30px 60px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.top h1{font-size:24px;margin:2px 0}.top p{font-size:11px;color:var(--muted);margin:0}.actions{display:flex;gap:9px;align-items:center}.iconbtn{border:1px solid var(--border);background:#fff;border-radius:12px;width:38px;height:38px}.profile{display:flex;align-items:center;gap:8px;margin-left:8px}.avatar{width:37px;height:37px;border-radius:50%;background:#dbe6ff;color:#214a9b;display:grid;place-items:center;font-size:11px;font-weight:700}.profile small{display:block;color:var(--muted);font-size:9px}
+.hero{background:linear-gradient(120deg,#eef4ff,#fff);border:1px solid #e3eafa;border-radius:22px;padding:25px 28px;position:relative;overflow:hidden;box-shadow:var(--shadow);margin-bottom:18px}.hero h2{margin:0 0 7px;font-size:27px}.hero p{max-width:600px;color:var(--muted);font-size:12px;line-height:1.6}.hero .motif{position:absolute;right:55px;top:8px;font-size:90px;opacity:.09}.pill{display:inline-block;margin-top:12px;background:#fff;border:1px solid #dfe8fb;color:#315ed1;padding:7px 11px;border-radius:20px;font-size:9px;font-weight:700}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}.metric{position:relative}.metric small{color:var(--muted);font-size:10px}.metric strong{display:block;font-size:25px;margin:8px 0}.metric em{font-style:normal;color:var(--green);font-size:9px}.metric .mi{position:absolute;right:15px;top:15px;width:38px;height:38px;border-radius:12px;background:#edf2ff;display:grid;place-items:center}.section{margin-top:16px}.title{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.title h3{font-size:14px;margin:0}.link{font-size:10px;color:#315ed1}.table{width:100%;border-collapse:collapse}.table th,.table td{text-align:left;padding:11px 8px;border-bottom:1px solid #edf0f4;font-size:10px}.table th{font-size:9px;color:#8290a6;text-transform:uppercase;letter-spacing:.3px}.badge{padding:4px 7px;border-radius:8px;background:#eef3ff;color:#315ed1;font-size:8px}.green{background:#e8f8f2;color:#18805e}.orange{background:#fff4df;color:#a96b14}.red{background:#ffedf0;color:#b83f4b}.gray{background:#f0f2f6;color:#657084}
+.search{display:flex;gap:8px;margin-bottom:13px}.search input,.form input,.form select,.form textarea{border:1px solid var(--border);border-radius:10px;padding:10px 11px;background:#fff;outline:none;width:100%;font-size:10px}.btn{border:0;border-radius:10px;padding:10px 14px;background:#315ed1;color:#fff;font-size:10px;font-weight:700}.btn.secondary{background:#edf3ff;color:#315ed1}.btn.light{background:#f3f5f8;color:#556174}.btn.danger{background:#ffedf0;color:#b83f4b}.form{display:grid;gap:11px}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.form label{font-size:9px;color:#657084;display:grid;gap:5px}.list{display:grid;gap:9px}.listitem{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid #edf0f4;border-radius:12px}.listitem .grow{flex:1}.listitem strong{font-size:10px}.listitem small{display:block;color:var(--muted);font-size:8px;margin-top:3px}.progress{height:7px;background:#edf0f5;border-radius:10px;overflow:hidden}.progress span{display:block;height:100%;background:#315ed1;border-radius:10px}.chartbox{height:180px;display:flex;align-items:flex-end;gap:12px;padding:20px 10px 5px;background:linear-gradient(#fff,#fbfcff);border-radius:12px}.bar{flex:1;background:linear-gradient(#5778e2,#dbe4ff);border-radius:7px 7px 2px 2px}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{min-height:72px;border:1px solid #edf0f4;border-radius:9px;padding:7px;font-size:8px;color:#7d889b}.day b{display:block;color:#17233d;font-size:10px;margin-bottom:6px}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.quick button{border:1px solid #e4eaf5;background:#f8faff;border-radius:12px;padding:14px 8px;color:#315ed1;font-size:9px}.empty{padding:35px;text-align:center;color:#8b96a8;font-size:11px}.notice{padding:11px;border-radius:11px;background:#eef4ff;color:#315ed1;font-size:9px;line-height:1.5}.student-head{display:flex;align-items:center;gap:14px}.bigavatar{width:65px;height:65px;border-radius:20px;background:linear-gradient(135deg,#dce7ff,#aec1ef);display:grid;place-items:center;font-weight:800;color:#214a9b}.tabs{display:flex;gap:6px;border-bottom:1px solid var(--border);margin-bottom:15px}.tabs button{border:0;background:none;padding:9px 11px;font-size:9px;color:#7c8798}.tabs button.active{color:#315ed1;border-bottom:2px solid #315ed1}.donut{width:130px;height:130px;border-radius:50%;background:conic-gradient(#315dd1 0 71%,#f1b44c 71% 91%,#e35d68 91% 100%);display:grid;place-items:center}.donut:after{content:"₹1.25L";width:82px;height:82px;background:#fff;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800}.mobile-nav{display:none}
+@media(max-width:1100px){.grid4{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr 1fr}.sidebar{width:220px}.main{margin-left:220px}}
+@media(max-width:700px){.sidebar{display:none}.main{margin-left:0;padding:16px 13px 80px}.top h1{font-size:20px}.profile>div:not(.avatar){display:none}.grid4,.grid3,.grid2,.formgrid{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}.mobile-nav{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;height:64px;background:#fff;border-top:1px solid var(--border);justify-content:space-around;align-items:center}.mobile-nav button{border:0;background:none;color:#7d899b;font-size:8px}.mobile-nav button.active{color:#315ed1}.hero .motif{right:-10px}.calendar{grid-template-columns:repeat(7,1fr);gap:3px}.day{min-height:55px;padding:4px;font-size:7px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brandmark">🥋</div><div><b>DOJO360</b><small>TRAIN. CONNECT. PROGRESS.</small></div></div>
+  <nav class="nav" id="nav"></nav>
+  <div class="sidefoot"><b>Taekwondo Academy Platform</b><br>Coach • Parent • Athlete<br>Training • Progress • Communication • Fees</div>
+</aside>
+<main class="main">
+  <header class="top">
+    <div><p>DOJO360 Academy Management</p><h1 id="pageTitle">Dashboard</h1></div>
+    <div class="actions"><button class="iconbtn">⌕</button><button class="iconbtn" onclick="toast('3 new notifications')">♧</button><button class="iconbtn">▢</button><div class="profile"><div class="avatar">MC</div><div><b style="font-size:10px">Master Coach</b><small>Academy Admin</small></div></div></div>
+  </header>
+  <div id="content"></div>
+</main>
+<nav class="mobile-nav" id="mobileNav"></nav>
+</div>
+<script>
+const pages=[
+["dashboard","▦","Dashboard"],["students","♙","Students"],["student","◉","Student Profile"],["classes","▣","Classes & Schedule"],["attendance","✓","Attendance"],["training","◈","Training Plans"],["updates","◷","Daily Updates"],["performance","⌁","Performance"],["belts","▰","Belt Progression"],["fees","₹","Fees & Payments"],["communication","◌","Communication"],["reports","▥","Reports"],["events","🏆","Events & Tournaments"],["documents","▤","Documents"],["settings","⚙","Settings"]
+];
+const nav=document.getElementById("nav");
+nav.innerHTML=pages.filter(p=>p[0]!=="student").map(p=>`<button data-page="${p[0]}"><i>${p[1]}</i>${p[2]}</button>`).join("");
+document.getElementById("mobileNav").innerHTML=pages.slice(0,5).map(p=>`<button data-page="${p[0]}"><div style="font-size:17px">${p[1]}</div>${p[2]}</button>`).join("");
+function card(title,body,link=""){return `<div class="card"><div class="title"><h3>${title}</h3>${link?`<span class="link">${link}</span>`:""}</div>${body}</div>`}
+function table(headers,rows){return `<table class="table"><thead><tr>${headers.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table>`}
+function metric(label,value,change,icon){return `<div class="card metric"><small>${label}</small><strong>${value}</strong><em>${change}</em><div class="mi">${icon}</div></div>`}
+const students=[
+["ST-001","Aarav Sharma","14","Black Belt","Intermediate","92%"],
+["ST-002","Vihaan Kapoor","13","Red Belt","Advanced","89%"],
+["ST-003","Sara Khan","15","Blue Belt","Intermediate","87%"],
+["ST-004","Rohan Mehta","12","Green Belt","Beginner","85%"],
+["ST-005","Diya Nair","10","Yellow Belt","Kids Beginner","91%"],
+["ST-006","Arjun Rao","16","Red Belt","Competition","94%"]
+];
+function dashboard(){
+return `<section class="hero"><div class="hero .inner"><h2>Build champions, one kick at a time.</h2><p>Manage your academy, connect with parents, track athlete development and build a stronger training culture — all in one place.</p><span class="pill">태권도 · DISCIPLINE · FOCUS · EXCELLENCE</span></div><div class="motif">🥋</div></section>
+<div class="grid4">${metric("Total Students","128","↑ 12 this month","♟")}${metric("Attendance Today","92%","↑ 6% from yesterday","✓")}${metric("Active Classes","14","↑ 2 this month","🥋")}${metric("Pending Fees","₹24,350","28 students pending","₹")}</div>
+<div class="grid3 section">${card("Attendance Overview",`<div class="chartbox"><span class="bar" style="height:72%"></span><span class="bar" style="height:66%"></span><span class="bar" style="height:86%"></span><span class="bar" style="height:79%"></span><span class="bar" style="height:91%"></span><span class="bar" style="height:82%"></span><span class="bar" style="height:75%"></span></div>`,"This Week ▾")}
+${card("Upcoming Classes",`<div class="list">
+<div class="listitem"><b style="font-size:9px;color:#315ed1;width:58px">05:00</b><div class="grow"><strong>Kids Beginners</strong><small>Dojo 1 · White Belt</small></div><span class="badge">24</span></div>
+<div class="listitem"><b style="font-size:9px;color:#315ed1;width:58px">06:00</b><div class="grow"><strong>Intermediate</strong><small>Dojo 1 · Blue Belt</small></div><span class="badge">28</span></div>
+<div class="listitem"><b style="font-size:9px;color:#315ed1;width:58px">07:00</b><div class="grow"><strong>Advanced</strong><small>Dojo 1 · Red & Black</small></div><span class="badge">22</span></div></div>`,"View All")}
+${card("Recent Announcements",`<div class="list"><div class="listitem"><div>📣</div><div class="grow"><strong>Belt Grading Test</strong><small>Black belt grading test this month.</small></div><span class="gray badge">20 May</span></div><div class="listitem"><div>🏕️</div><div class="grow"><strong>Summer Camp</strong><small>Registration is now open.</small></div><span class="gray badge">18 May</span></div><div class="listitem"><div>🏆</div><div class="grow"><strong>Competition Training</strong><small>Special training starts Monday.</small></div><span class="gray badge">17 May</span></div></div>`,"View All")}</div>
+<div class="grid3 section">${card("Fee Collection",`<div style="display:flex;gap:20px;align-items:center"><div class="donut"></div><div class="list" style="font-size:9px;color:#718096"><div>🔵 Collected ₹1,25,000</div><div>🟡 Pending ₹45,350</div><div>🔴 Overdue ₹9,650</div></div></div>`)}
+${card("Students by Belt",`<div class="list">${["White Belt|28|#e7eaf0","Yellow Belt|30|#efc127","Green Belt|26|#30a86c","Blue Belt|24|#315dd1","Red Belt|12|#db4d55","Black Belt|8|#111827"].map(x=>{let [a,b,c]=x.split("|");return `<div style="display:flex;gap:9px;align-items:center;font-size:9px"><span style="width:38px;height:7px;border-radius:4px;background:${c}"></span><span style="flex:1;color:#718096">${a}</span><b>${b}</b></div>`}).join("")}</div>`)}
+${card("Top Performers",students.slice(0,4).map(s=>`<div class="listitem" style="border:0;padding:7px 0"><div class="avatar">${s[1].split(" ").map(x=>x[0]).join("")}</div><div class="grow"><strong>${s[1]}</strong><small>${s[3]} · ${s[4]}</small></div><b style="color:#315ed1;font-size:10px">${s[5]}</b></div>`).join(""))}</div>`;
+}
+function studentsPage(){
+return `<div class="grid4">${metric("Active Students","128","12 new this month","♟")}${metric("Avg Attendance","92%","+4.2%","✓")}${metric("Black Belts","8","2 promotions","▰")}${metric("Competition Team","18","6 events upcoming","🏆")}</div>
+<div class="card section"><div class="title"><h3>Students</h3><button class="btn" onclick="toast('Add Student form opened')">+ Add Student</button></div><div class="search"><input placeholder="Search student, parent, belt or ID..." oninput="filterStudents(this.value)"><button class="btn secondary">Filters</button></div><div id="studentTable">${studentTable(students)}</div></div>`;
+}
+function studentTable(data){return table(["ID","Student","Age","Belt","Class","Attendance"],data.map(s=>[s[0],`<a href="#student" onclick="go('student');return false" style="color:#315ed1;font-weight:700">${s[1]}</a>`,s[2],`<span class="badge">${s[3]}</span>`,s[4],`<b>${s[5]}</b>`]));}
+function filterStudents(q){const x=students.filter(s=>s.join(" ").toLowerCase().includes(q.toLowerCase()));document.getElementById("studentTable").innerHTML=studentTable(x);}
+function studentProfile(){
+return `<div class="card"><div class="student-head"><div class="bigavatar">AS</div><div style="flex:1"><h2 style="margin:0;font-size:20px">Aarav Sharma</h2><p style="margin:5px 0;color:#718096;font-size:10px">ST-001 · Age 14 · Intermediate Class · Black Belt 1st Dan</p><span class="badge green">Active</span></div><button class="btn">Edit Profile</button></div></div>
+<div class="tabs section"><button class="active">Overview</button><button>Attendance</button><button>Performance</button><button>Training</button><button>Payments</button></div>
+<div class="grid4">${metric("Attendance","92%","12 day streak","✓")}${metric("Classes","12","This month","▣")}${metric("Performance","92/100","+5 this month","⌁")}${metric("Next Belt","Black 2nd Dan","Assessment due","▰")}</div>
+<div class="grid2 section">${card("Current Training Plan",`<div class="notice">Competition preparation · 8-week plan</div><div style="margin-top:12px" class="list"><div><b style="font-size:10px">Technical</b><div class="progress" style="margin-top:5px"><span style="width:82%"></span></div></div><div><b style="font-size:10px">Physical</b><div class="progress" style="margin-top:5px"><span style="width:74%"></span></div></div><div><b style="font-size:10px">Tactical</b><div class="progress" style="margin-top:5px"><span style="width:68%"></span></div></div></div>`,"Open Plan")}
+${card("Latest Coach Update",`<div class="notice">Excellent improvement in sparring. Focus this week: distance control, counter timing and recovery between rounds.</div><p style="font-size:9px;color:#718096;margin-top:10px">Coach: Master Coach · Today, 6:45 PM</p>`)}
+${card("Parent & Emergency",`<div class="list"><div><small style="color:#718096">Parent</small><strong style="display:block;font-size:10px">Rajesh Sharma</strong></div><div><small style="color:#718096">Mobile</small><strong style="display:block;font-size:10px">+91 98XXXXXX21</strong></div><div><small style="color:#718096">Emergency</small><strong style="display:block;font-size:10px">Parent contact</strong></div></div>`)}
+${card("Recent Performance",table(["Metric","Score","Trend"],[["Technique","94/100","↑"],["Speed","90/100","↑"],["Tactical","88/100","↑"],["Discipline","96/100","→"]]))}</div>`;
+}
+function classesPage(){
+let rows=[["05:00 PM","Kids Beginners","Master Priya","24 / 30","Dojo 1"],["06:00 PM","Intermediate","Master Coach","28 / 30","Dojo 1"],["07:00 PM","Advanced","Master Arjun","22 / 24","Dojo 1"],["08:00 PM","Competition Team","Master Coach","16 / 18","Dojo 2"]];
+return `<div class="grid4">${metric("Today's Classes","14","2 more than yesterday","▣")}${metric("Students Scheduled","128","91% expected","♟")}${metric("Available Seats","18","Across all classes","＋")}${metric("Coaches Active","7","Today","🥋")}</div><div class="card section"><div class="title"><h3>Class Schedule</h3><button class="btn">+ Create Class</button></div><div class="tabs"><button class="active">Today</button><button>Week</button><button>Month</button></div>${table(["Time","Class","Coach","Students","Location"],rows.map(r=>[r[0],`<b>${r[1]}</b>`,r[2],`<span class="badge">${r[3]}</span>`,r[4]]))}</div><div class="card section"><div class="title"><h3>Weekly Calendar</h3><span class="link">August 2026</span></div><div class="calendar">${Array.from({length:28},(_,i)=>`<div class="day"><b>${i+1}</b>${i%4===0?"Kids Beginner":i%4===1?"Intermediate":i%4===2?"Advanced":"—"}</div>`).join("")}</div></div>`;
+}
+function attendancePage(){
+return `<div class="grid4">${metric("Today's Attendance","92%","↑ 6% yesterday","✓")}${metric("Present","118","of 128 expected","♟")}${metric("Late","5","Need follow-up","◷")}${metric("Absent","5","3 excused","—")}</div><div class="card section"><div class="title"><h3>Mark Attendance — Intermediate · 06:00 PM</h3><button class="btn" onclick="toast('Attendance saved')">Save Attendance</button></div>${table(["Student","Belt","Status","Note"],students.map((s,i)=>[s[1],s[3],`<select style="border:1px solid #e5eaf1;border-radius:7px;padding:5px;font-size:9px"><option>${i===2?"Absent":"Present"}</option><option>Late</option><option>Excused</option></select>`,i===2?"Family event":"—"]))}</div>`;
+}
+function trainingPage(){
+return `<div class="grid4">${metric("Active Plans","38","6 competition plans","◈")}${metric("Plans Due","7","This week","◷")}${metric("Avg Completion","84%","+5%","✓")}${metric("Coach Updates","46","This month","⌁")}</div><div class="grid2 section">${card("Training Plans",table(["Plan","Student / Group","Period","Progress","Status"],[["State Championship","Competition Team","8 weeks","82%","Active"],["Belt Promotion","Intermediate","4 weeks","68%","Active"],["Summer Camp","Kids Beginners","3 weeks","91%","Active"],["Poomsae Development","Advanced","6 weeks","55%","Review"]].map(r=>[r[0],r[1],r[2],`<b>${r[3]}</b>`,`<span class="badge green">${r[4]}</span>`])),"+ Create Plan")}${card("Today's Focus",`<div class="quick"><button>🥋 Technical</button><button>⚡ Speed</button><button>🎯 Tactical</button><button>🧘 Mental</button><button>💪 Conditioning</button><button>🧘 Recovery</button></div>`,"Plan Calendar")}</div>`;
+}
+function updatesPage(){
+return `<div class="card"><div class="title"><h3>Daily Training Update</h3><button class="btn" onclick="toast('Daily update saved and parent notified')">Publish Update</button></div><div class="form"><div class="formgrid"><label>Date<input type="date" value="2026-08-09"></label><label>Class<select><option>Intermediate · 06:00 PM</option></select></label></div><div class="formgrid"><label>Training Focus<input value="Footwork, counter timing, sparring"></label><label>Duration<input value="60 minutes"></label></div><label>Session Summary<textarea rows="4">Students worked on distance control, roundhouse combinations and controlled sparring.</textarea></label></div></div><div class="grid2 section">${card("Student Feedback",students.slice(0,4).map(s=>`<div class="listitem"><div class="avatar">${s[1][0]}</div><div class="grow"><strong>${s[1]}</strong><small>Technical performance: Strong · Effort: Excellent</small></div><span class="badge green">Send</span></div>`).join(""))}${card("Next Session Focus",`<div class="notice">Reinforce counter-attacks, reaction speed and recovery discipline.</div><div style="margin-top:12px" class="quick"><button>Technical</button><button>Physical</button><button>Tactical</button><button>Mental</button></div>`)}</div>`;
+}
+function performancePage(){
+return `<div class="grid4">${metric("Avg Technical","88/100","+4.1","⌁")}${metric("Avg Physical","84/100","+6.2","⚡")}${metric("Avg Tactical","81/100","+3.8","🎯")}${metric("Avg Discipline","94/100","+1.9","◉")}</div><div class="grid2 section">${card("Performance Trend",`<div class="chartbox"><span class="bar" style="height:52%"></span><span class="bar" style="height:59%"></span><span class="bar" style="height:64%"></span><span class="bar" style="height:70%"></span><span class="bar" style="height:76%"></span><span class="bar" style="height:84%"></span><span class="bar" style="height:91%"></span></div>`,"Last 8 weeks")}${card("Performance Matrix",table(["Area","Score","Target","Status"],[["Technique","88","90","On Track"],["Speed","84","85","On Track"],["Power","79","85","Needs Work"],["Tactical","81","88","Focus"],["Discipline","94","90","Excellent"]].map(r=>[r[0],r[1],r[2],`<span class="badge ${r[3]==="Excellent"?"green":r[3]==="Needs Work"?"orange":""}">${r[3]}</span>`])) )}</div>`;
+}
+function beltsPage(){
+return `<div class="grid4">${metric("White Belt","28","22% of students","")}${metric("Yellow Belt","30","23%","")}${metric("Green / Blue","50","39%","")}${metric("Red / Black","20","16%","▰")}</div><div class="card section"><div class="title"><h3>Belt Progression</h3><button class="btn">+ Schedule Grading</button></div>${table(["Student","Current Belt","Next Belt","Eligibility","Assessment"],students.map((s,i)=>[s[1],s[3],i<2?"2nd Dan":"Next Grade",i%2?"Ready":"Training",`<span class="badge ${i%2?"green":"orange"}">${i%2?"Eligible":"In Progress"}</span>`]))}</div>`;
+}
+function feesPage(){
+return `<div class="grid4">${metric("Collected","₹1,25,000","71% of billed","₹")}${metric("Pending","₹45,350","26% of billed","₹")}${metric("Overdue","₹9,650","5% of billed","!")}${metric("Invoices","128","12 new this month","▤")}</div><div class="card section"><div class="title"><h3>Invoices & Payments</h3><button class="btn">+ Create Invoice</button></div>${table(["Invoice","Student","Fee Type","Amount","Due","Status"],[["INV-1028","Aarav Sharma","Monthly Training","₹3,000","05 Aug","Paid"],["INV-1029","Vihaan Kapoor","Monthly Training","₹3,000","05 Aug","Pending"],["INV-1030","Sara Khan","Competition Fee","₹2,500","10 Aug","Pending"],["INV-1031","Rohan Mehta","Monthly Training","₹3,000","01 Aug","Overdue"]].map(r=>[...r.slice(0,5),`<span class="badge ${r[5]==="Paid"?"green":r[5]==="Overdue"?"red":"orange"}">${r[5]}</span>`]))}</div><div class="grid2 section">${card("Fee Plans",table(["Plan","Frequency","Amount","Students"],[["Monthly Taekwondo","Monthly","₹3,000","82"],["Quarterly","Quarterly","₹8,000","31"],["Annual","Annual","₹28,000","15"]]))}${card("Payment Methods",`<div class="list"><div class="listitem"><div>UPI</div><div class="grow"></div><b>58%</b></div><div class="listitem"><div>Bank Transfer</div><div class="grow"></div><b>22%</b></div><div class="listitem"><div>Cash</div><div class="grow"></div><b>17%</b></div><div class="listitem"><div>Other</div><div class="grow"></div><b>3%</b></div></div>`)}</div>`;
+}
+function communicationPage(){
+return `<div class="grid3">${card("Parent Messages",`<div class="list">${["Rajesh Sharma · Aarav","Meena Kapoor · Vihaan","Anita Khan · Sara"].map((x,i)=>`<div class="listitem"><div class="avatar">${x[0]}</div><div class="grow"><strong>${x}</strong><small>${i===0?"How is his sparring progress?":"Thank you, Coach."}</small></div><span class="badge">${i+1}</span></div>`).join("")}</div>`,"View Inbox")}${card("Announcements",`<div class="list"><div class="listitem"><div>📣</div><div class="grow"><strong>Belt Grading</strong><small>Sent to 128 students</small></div></div><div class="listitem"><div>🏆</div><div class="grow"><strong>Competition Camp</strong><small>Sent to competition team</small></div></div></div>`,"+ New")}${card("Quick Communication",`<div class="quick"><button>📣 Announcement</button><button>💬 Parent Message</button><button>📅 Meeting</button><button>🔔 Notification</button></div>`)}</div><div class="card section"><div class="title"><h3>Message Thread</h3><span class="badge green">Active</span></div><div class="notice">Parent: “Coach, could you share Aarav's focus for this week?”</div><div style="margin:10px 0 0 30px;padding:11px;background:#f4f7ff;border-radius:10px;font-size:9px">Coach: “Distance control and counter timing. I’ll update his plan after Friday’s session.”</div></div>`;
+}
+function reportsPage(){
+return `<div class="grid4">${metric("Monthly Revenue","₹1.25L","+8.4%","₹")}${metric("Avg Attendance","92%","+4.2%","✓")}${metric("Student Retention","94%","+2.1%","♟")}${metric("Training Sessions","186","+12%","◈")}</div><div class="grid2 section">${card("Reports",`<div class="quick"><button>📊 Attendance Report</button><button>₹ Fee Collection</button><button>⌁ Performance Report</button><button>🥋 Belt Progression</button><button>🏆 Competition Report</button><button>👥 Student Register</button></div>`)}${card("Monthly Trend",`<div class="chartbox"><span class="bar" style="height:45%"></span><span class="bar" style="height:52%"></span><span class="bar" style="height:61%"></span><span class="bar" style="height:68%"></span><span class="bar" style="height:76%"></span><span class="bar" style="height:84%"></span><span class="bar" style="height:90%"></span></div>`)}</div>`;
+}
+function eventsPage(){
+return `<div class="grid4">${metric("Upcoming Events","6","Next 90 days","🏆")}${metric("Competition Team","18","Registered athletes","♟")}${metric("Medals YTD","32","↑ 8 this year","🏆")}${metric("Registrations","14","Pending action","▤")}</div><div class="card section"><div class="title"><h3>Events & Tournaments</h3><button class="btn">+ Add Event</button></div>${table(["Event","Date","Location","Category","Participants","Status"],[["Telangana State Championship","24 Aug","Hyderabad","Kyorugi","18","Registered"],["City Poomsae Open","07 Sep","Hyderabad","Poomsae","12","Open"],["National Selection Trial","20 Sep","Delhi","Kyorugi","6","Planned"],["Academy Belt Grading","25 Aug","Main Dojo","All Belts","48","Scheduled"]].map(r=>[r[0],r[1],r[2],r[3],r[4],`<span class="badge green">${r[5]}</span>`]))}</div>`;
+}
+function documentsPage(){
+return `<div class="grid3">${card("Student Documents",`<div class="list"><div class="listitem"><div>📄</div><div class="grow"><strong>Consent Forms</strong><small>128 documents</small></div><span class="badge">Open</span></div><div class="listitem"><div>📄</div><div class="grow"><strong>Medical Records</strong><small>Restricted access</small></div><span class="badge">Open</span></div></div>`)}${card("Certificates",`<div class="list"><div class="listitem"><div>🏅</div><div class="grow"><strong>Belt Certificates</strong><small>86 uploaded</small></div></div><div class="listitem"><div>🏆</div><div class="grow"><strong>Competition Certificates</strong><small>42 uploaded</small></div></div></div>`)}${card("Upload",`<div class="notice">Secure document storage. Files are access-controlled by role.</div><button class="btn" style="margin-top:12px">Upload Document</button>`)}</div>`;
+}
+function settingsPage(){
+return `<div class="grid2">${card("Academy Settings",`<div class="form"><div class="formgrid"><label>Academy Name<input value="DOJO360 Taekwondo Academy"></label><label>Currency<select><option>INR — ₹</option></select></label></div><label>Address<textarea rows="3">Hyderabad, Telangana, India</textarea></label><div><button class="btn">Save Changes</button></div></div>`)}${card("System Settings",`<div class="list"><div class="listitem"><div class="grow"><strong>Notifications</strong><small>Push, email and in-app</small></div><span class="badge green">Enabled</span></div><div class="listitem"><div class="grow"><strong>Database</strong><small>PostgreSQL · Connected</small></div><span class="badge green">Healthy</span></div><div class="listitem"><div class="grow"><strong>Last Backup</strong><small>Today · 03:00 AM</small></div><span class="badge">View</span></div></div>`)}${card("Roles & Permissions",`<div class="list"><div class="listitem"><div class="grow"><strong>Super Admin</strong><small>Full system access</small></div><span class="badge">Manage</span></div><div class="listitem"><div class="grow"><strong>Coach</strong><small>Students, training, attendance</small></div><span class="badge">Manage</span></div><div class="listitem"><div class="grow"><strong>Parent</strong><small>Own child data and communication</small></div><span class="badge">Manage</span></div></div>`)}${card("Application",`<div class="notice"><b>DOJO360 v1.0.0</b><br>Train. Connect. Progress.<br><br>Local PWA demonstration build.</div>`)}</div>`;
+}
+function page(name){
+document.querySelectorAll(".nav button,.mobile-nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===name));
+document.getElementById("pageTitle").textContent=pages.find(p=>p[0]===name)?.[2]||"Dashboard";
+const views={dashboard,students:studentsPage,student:studentProfile,classes:classesPage,attendance:attendancePage,training:trainingPage,updates:updatesPage,performance:performancePage,belts:beltsPage,fees:feesPage,communication:communicationPage,reports:reportsPage,events:eventsPage,documents:documentsPage,settings:settingsPage};
+document.getElementById("content").innerHTML=(views[name]||dashboard)();
+window.scrollTo({top:0,behavior:"smooth"});
+}
+function go(name){location.hash=name;page(name)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-page]");if(b)go(b.dataset.page)});
+function toast(msg){let t=document.createElement("div");t.textContent=msg;t.style="position:fixed;right:20px;bottom:25px;background:#0c2143;color:#fff;padding:12px 16px;border-radius:10px;font-size:10px;z-index:1000;box-shadow:0 8px 25px #0002";document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
+window.addEventListener("hashchange",()=>page(location.hash.slice(1)||"dashboard"));
+page(location.hash.slice(1)||"dashboard");
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+
+(function () {
+  const pageNames = {
+    dashboard: "Dashboard",
+    students: "Students",
+    student: "Student Profile",
+    classes: "Classes & Schedule",
+    attendance: "Attendance",
+    training: "Training Plans",
+    updates: "Daily Updates",
+    performance: "Performance",
+    belts: "Belt Progression",
+    fees: "Fees & Payments",
+    communication: "Communication",
+    reports: "Reports",
+    events: "Events & Tournaments",
+    documents: "Documents",
+    settings: "Settings"
+  };
+
+  const navButtons = document.querySelectorAll("[data-page]");
+  const content = document.getElementById("content");
+  const title = document.getElementById("pageTitle");
+
+  function showPage(name) {
+    if (!pageNames[name]) name = "dashboard";
+    navButtons.forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-page") === name);
+    });
+    title.textContent = pageNames[name];
+
+    // The original file contains the page renderer functions.
+    // Calling through a small map avoids any dependency on URL routing.
+    var views = {
+      dashboard: dashboard,
+      students: studentsPage,
+      student: studentProfile,
+      classes: classesPage,
+      attendance: attendancePage,
+      training: trainingPage,
+      updates: updatesPage,
+      performance: performancePage,
+      belts: beltsPage,
+      fees: feesPage,
+      communication: communicationPage,
+      reports: reportsPage,
+      events: eventsPage,
+      documents: documentsPage,
+      settings: settingsPage
+    };
+    content.innerHTML = (views[name] || dashboard)();
+    window.scrollTo(0, 0);
+  }
+
+  navButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      showPage(button.getAttribute("data-page"));
+    });
+  });
+
+  window.go = showPage;
+  window.addEventListener("hashchange", function () {
+    showPage(location.hash.replace("#", ""));
+  });
+
+  showPage(location.hash.replace("#", "") || "dashboard");
+})();
+</script>
+<noscript><div style="position:fixed;inset:0;background:#fff;display:grid;place-items:center;padding:30px;font-family:Arial">Please enable JavaScript to use the DOJO360 UI mockup.</div></noscript></body>
+</html>
